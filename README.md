@@ -85,7 +85,7 @@ This project is suitable for:
 ---
 
 ## 👤 Author
-Anton Stepanyan
+Artashes Grigoryan
 
 ---
 
